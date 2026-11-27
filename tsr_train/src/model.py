@@ -1,3 +1,6 @@
+# Создание модели ResNet18 для классификации с адаптацией финального слоя под нужное число классов.
+# Включает тестовый прогон для проверки архитектуры, количества параметров и форм тензоров.
+
 import torch
 from torch import nn
 from torchvision.models import ResNet18_Weights, resnet18
